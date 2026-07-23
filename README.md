@@ -65,9 +65,13 @@ python3 gen_voice.py    # phone-guy voice (macOS only)
 ```bash
 pip install pyinstaller
 python3 -m PyInstaller --name "Five Nights with Beasts" --windowed --noconfirm --clean \
-  --add-data "sounds:sounds" --hidden-import numpy \
-  --hidden-import arabic_reshaper --hidden-import bidi game.py
+  --icon AppIcon.icns --add-data "sounds:sounds" \
+  --hidden-import arabic_reshaper --hidden-import bidi --hidden-import bidi.algorithm game.py
 # result: dist/Five Nights with Beasts.app
+
+# The app icon (AppIcon.icns) is generated from a game screenshot:
+#   python3 make_icon.py          # crops the beast face -> icon_1024.png
+#   # then sips/iconutil turn icon_1024.png into AppIcon.icns
 ```
 
 ## ⚠️ Notes

@@ -15,3 +15,6 @@ sounds/_voice_raw.wav
 
 # macOS
 .DS_Store
+
+# Промежуточная папка для сборки иконки
+AppIcon.iconset/
