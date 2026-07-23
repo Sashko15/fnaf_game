@@ -6,6 +6,14 @@ All art is drawn with code, all sounds are synthesized procedurally with **numpy
 > Ты — ночной охранник в пиццерии. Продержись 5 ночей: следи за камерами, закрывай двери,
 > запечатывай вентиляцию и экономь энергию, пока три жутких аниматроника бродят по зданию.
 
+## 📸 Screenshots
+
+| Main menu | The office |
+|:---:|:---:|
+| ![Main menu](screenshots/menu.png) | ![The office](screenshots/office.png) |
+| **Surveillance cameras** | **Jump-scare!** |
+| ![Surveillance cameras](screenshots/cameras.png) | ![Jump-scare](screenshots/jumpscare.png) |
+
 ## ✨ Features
 - **5 progressive nights** with increasing difficulty
 - **3 custom animatronics** (Elephant, Tiger, Hippo) — hand-coded sprites
