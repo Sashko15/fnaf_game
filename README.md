@@ -1,4 +1,8 @@
-# Five Nights with Beasts 🐘🐯🦛
+<p align="center">
+  <img src="icon_1024.png" width="180" alt="Five Nights with Beasts app icon">
+</p>
+
+<h1 align="center">Five Nights with Beasts 🐘🐯🦛</h1>
 
 A 2D FNAF-style survival horror game made from scratch in **Python + pygame**.
 All art is drawn with code, all sounds are synthesized procedurally with **numpy**.
