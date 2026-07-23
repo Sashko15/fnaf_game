@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Игровое сохранение (создаётся при игре)
+save.json
+
+# Сборка PyInstaller
+build/
+dist/
+*.spec
+
+# Временные аудиофайлы генератора голоса
+sounds/_voice_raw.wav
+
+# macOS
+.DS_Store
